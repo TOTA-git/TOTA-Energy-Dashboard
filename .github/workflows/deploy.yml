@@ -28,7 +28,11 @@ jobs:
           sudo apt-get install -y \
             libcurl4-openssl-dev \
             libssl-dev \
-            libxml2-dev
+            libxml2-dev \
+            libgdal-dev \
+            libproj-dev \
+            libgeos-dev \
+            libudunits2-dev
           
       - name: Install rsconnect
         run: |
@@ -45,7 +49,7 @@ jobs:
       # Installs all R packages needed
       - name: Install R Package Dependencies
         run: |
-          Rscript -e 'install.packages(c("bslib", "dplyr", "fresh", "ggplot2", "httr", "leaflet", "plotly", "readr", "bcmaps", "sf", "shiny", "shinydashboard", "stringr", "tidyr", "jsonlite"))'
+          Rscript -e 'install.packages(c("sf", "bslib", "dplyr", "fresh", "ggplot2", "httr", "leaflet", "plotly", "readr", "bcmaps", "shiny", "shinydashboard", "stringr", "tidyr", "jsonlite"))'
 
       - name: Authenticate and deploy to tota2
         env:
