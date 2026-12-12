@@ -1,6 +1,6 @@
 dataset,timestamp,status,n_rows,message
-charging_stations,2026-12-11 08:42:39,success,326,NA
-charging_stations_freshness,2026-12-11 08:42:39,success,1,NA
-generation_tech,2026-12-11 08:42:41,success,414,NA
-end_use,2026-12-11 08:42:43,success,1794,NA
-energy_modified,2026-12-11 08:42:43,success,1,NA
+charging_stations,2026-12-12 08:58:57,success,326,NA
+charging_stations_freshness,2026-12-12 08:58:57,success,1,NA
+generation_tech,2026-12-12 08:58:58,success,414,NA
+end_use,2026-12-12 08:58:59,success,1794,NA
+energy_modified,2026-12-12 08:59:00,success,1,NA
