@@ -482,7 +482,7 @@ server <- function(input, output, session) {
   output$EnergyTechPlot <- renderPlot({
     
     plot_width <- session$clientData$output_EnergyTechPlot_width
-    is_narrow <- !is.null(plot_width) && plot_width < 600
+    is_narrow <- !is.null(plot_width) && plot_width < 800
     
     df_genTech_filtered <- df_genTech %>%
       filter(Variable != "Total") %>%
@@ -580,7 +580,7 @@ server <- function(input, output, session) {
   output$BCGenerationPlot <- renderPlotly({
     
     plot_width <- session$clientData$output_BCGenerationPlot_width
-    is_narrow <- !is.null(plot_width) && plot_width < 600
+    is_narrow <- !is.null(plot_width) && plot_width < 800
     
     df_genTech_filtered <- df_genTech %>%
       filter(Variable == "Total")
@@ -775,7 +775,7 @@ server <- function(input, output, session) {
   output$FuelPlot <- renderPlot({
     
     plot_width <- session$clientData$output_FuelPlot_width
-    is_narrow <- !is.null(plot_width) && plot_width < 600
+    is_narrow <- !is.null(plot_width) && plot_width < 800
     
     df_end_use_filtered <- df_end_use%>%
       filter(Variable != "Total End-Use", Sector == "Transportation") %>%
@@ -876,7 +876,7 @@ server <- function(input, output, session) {
   output$TransportationPlot <- renderPlotly({
     
     plot_width <- session$clientData$output_TransportationPlot_width
-    is_narrow <- !is.null(plot_width) && plot_width < 600
+    is_narrow <- !is.null(plot_width) && plot_width < 800
     
     df_end_use_filtered <- df_end_use %>%
       filter(Variable == "Total End-Use", Sector == "Transportation")

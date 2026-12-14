@@ -122,6 +122,18 @@ ui <- dashboardPage(
   ),
   
   dashboardBody(
+    
+    tags$style(HTML("
+          @media (min-width: 601px) and (max-width: 1100px) {
+            .tablet .col-sm-4 {
+              width: 100% !important;
+              max-width: 100% !important;}
+ 
+            .tablet .col-sm-3 {
+              width: 100% !important;
+              max-width: 100% !important;}
+          }")),
+    
     use_theme(TOTA_theme),
     
     tabItems(
@@ -283,10 +295,13 @@ ui <- dashboardPage(
             subtitle = "Data is updated by the National Laboratory of the Rockies"
           ),
           
-          valueBoxOutput("NumberOfStations", width = 3),
-          valueBoxOutput("NumberOfPlugs", width = 3),
-          valueBoxOutput("YOYPlugs", width = 3), 
-          valueBoxOutput("HotelStations", width = 3),
+          div(
+            class = "tablet",
+            valueBoxOutput("NumberOfStations", width = 3),
+            valueBoxOutput("NumberOfPlugs", width = 3),
+            valueBoxOutput("YOYPlugs", width = 3), 
+            valueBoxOutput("HotelStations", width = 3)
+          ),
           
           box(
             title = "Electric Charging Stations",
@@ -401,10 +416,13 @@ ui <- dashboardPage(
             subtitle = "Updated by Government of Canada Energy Regulator"
           ),
           
-          valueBoxOutput("TotalEnergy", width = 4),
-          valueBoxOutput("TotalRenewableEnergy", width = 4),
-          valueBoxOutput("leadingSource", width = 4),
-          
+          div(
+            class = "tablet",
+            valueBoxOutput("TotalEnergy", width = 4),
+            valueBoxOutput("TotalRenewableEnergy", width = 4),
+            valueBoxOutput("leadingSource", width = 4)
+          ),
+
           uiOutput("EnergyDonutPlotBox"),
           
           box(
@@ -480,9 +498,12 @@ ui <- dashboardPage(
             subtitle = "Updated by Government of Canada Energy Regulator"
           ),
           
-          valueBoxOutput("TotalTransportDemand", width = 4),
-          valueBoxOutput("GasShare", width = 4),
-          valueBoxOutput("AviationShare", width = 4),
+          div(
+            class = "tablet",
+            valueBoxOutput("TotalTransportDemand", width = 4),
+            valueBoxOutput("GasShare", width = 4),
+            valueBoxOutput("AviationShare", width = 4)
+          ),
           
           uiOutput("FuelBarChartPlotBox"),
 
